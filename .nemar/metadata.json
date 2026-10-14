@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Leon Taquet": {
+      "orcid": "0000-0001-7337-8096"
+    },
+    "Brian Conway": {},
+    "Tim Boerger": {},
+    "Sarah Young": {},
+    "Stephanie Schwartz": {},
+    "Brian Schmit": {},
+    "Max Krucoff": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.22056560.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000531",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000531",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (figshare 22056560)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "98.15 MB (4 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains a single intraoperative recording acquired during an awake craniotomy while the patient performed hand trials. It includes one electrocorticography (ECoG) channel and a TTL synchronization line, sampled at 1 kHz for about 5729 s. The 36 TTL windows and the first TTL spike drop are provided as events, and the data were converted to BrainVision format from the original figshare release.",
+  "methods_description": "One ECoG channel and the TTL sync line were recorded at 1 kHz during hand trials in an awake craniotomy. The original MAT file was converted to a single BrainVision float32 run, with TTL window start and end samples encoded as events. Electrode location, reference, and filter details are not available in the release.",
+  "keywords": [
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
+    },
+    {
+      "term": "awake craniotomy"
+    },
+    {
+      "term": "intraoperative recording"
+    },
+    {
+      "term": "hand movement"
+    },
+    {
+      "term": "TTL synchronization"
+    }
+  ],
+  "source_hash": "ecbf92b04f1137e6e1fe37fa452cc8196843e12768bb3c27cddd4caf68bf6a51"
+}
