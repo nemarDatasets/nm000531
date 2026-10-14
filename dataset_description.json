@@ -1,0 +1,39 @@
+{
+  "Name": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (figshare 22056560)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Leon Taquet",
+    "Brian Conway",
+    "Tim Boerger",
+    "Sarah Young",
+    "Stephanie Schwartz",
+    "Brian Schmit",
+    "Max Krucoff"
+  ],
+  "HowToAcknowledge": "Cite Taquet, L.; Conway, B.; Boerger, T.; Young, S.; Schwartz, S.; Schmit, B.; Krucoff, M. (2023). ECoG+TTL. figshare. https://doi.org/10.6084/m9.figshare.22056560.v1",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.22056560.v1"
+  ],
+  "Keywords": [
+    "electrocorticography",
+    "awake craniotomy",
+    "intraoperative",
+    "hand movement",
+    "TTL"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.22056560.v1",
+      "DOI": "10.6084/m9.figshare.22056560.v1",
+      "Version": "v1 (md5 52c8d3fa5513c3412af2e14274bec64f)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "c1014s7_conv_l61.py",
+      "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
+    }
+  ]
+}

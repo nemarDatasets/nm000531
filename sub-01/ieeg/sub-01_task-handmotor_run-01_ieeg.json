@@ -1,0 +1,21 @@
+{
+  "TaskName": "handmotor",
+  "TaskDescription": "Intraoperative hand trials (kinematic and kinetic) during awake craniotomy (figshare 22056560 description: 'ECoG and TTL voltage signals as MATLAB mat files for the kinematic and kinetic intraoperative hand trials').",
+  "Instructions": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the release)",
+  "iEEGPlacementScheme": "single intraoperative ECoG channel (location not stated in the release)",
+  "ElectricalStimulation": false,
+  "RecordingType": "continuous",
+  "SamplingFrequency": 1000.0,
+  "RecordingDuration": 5729.0,
+  "ECOGChannelCount": 1,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1
+}

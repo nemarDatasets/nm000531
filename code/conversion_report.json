@@ -1,0 +1,14 @@
+{
+ "recording": {
+  "n_samples": 5729000,
+  "sfreq": 1000.0,
+  "n_channels": 2,
+  "float32_max_abs_err": 2.96621167628075e-08,
+  "roundtrip_ok": true,
+  "duration_s": 5729.0
+ },
+ "privacy_flags": [
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Tue Dec  6 10:46:18 2022"
+ ],
+ "n_events": 37
+}

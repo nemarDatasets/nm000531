@@ -1,0 +1,14 @@
+{
+  "trial_type": {
+    "Levels": {
+      "ttl_window": "release TTLwindow row (start/end sample of a TTL window, 36 rows)",
+      "first_ttl_spike_drop": "release variable firstTTLSpikeDrop"
+    }
+  },
+  "sample": {
+    "Description": "start sample index (release value, 1 kHz)"
+  },
+  "end_sample": {
+    "Description": "end sample index of the TTL window (release value)"
+  }
+}
