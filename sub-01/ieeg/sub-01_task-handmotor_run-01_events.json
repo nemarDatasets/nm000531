@@ -6,9 +6,9 @@
     }
   },
   "sample": {
-    "Description": "start sample index (release value, 1 kHz)"
+    "Description": "0-based sample index of the event onset in the recording (release TTLwindow start or firstTTLSpikeDrop minus 1: the release indices are MATLAB 1-based indices into EEGtime, whose first value is 0 s); onset = sample / 1000 Hz"
   },
   "end_sample": {
-    "Description": "end sample index of the TTL window (release value)"
+    "Description": "0-based sample index of the end of the TTL window (release TTLwindow end minus 1)"
   }
 }

@@ -1,2 +1,9 @@
+1.0.1 2026-10-16
+  - events.tsv: onsets and sample/end_sample moved 1 ms (1 sample) earlier; the release TTLwindow and firstTTLSpikeDrop values are
+    MATLAB 1-based indices (reported by Julien, 16 Oct 2026).
+  - ieeg.json: ElectricalStimulation set to true with ElectricalStimulationParameters (direct cortical stimulation during some
+    trials per Taquet et al. 2023); Manufacturer Nihon Kohden, model EEG-1200AA (same article).
+  - README updated accordingly.
+
 1.0.0 2026-10-14
   - BIDS conversion of figshare 22056560 for NEMAR (convert_20261014 slice 7).

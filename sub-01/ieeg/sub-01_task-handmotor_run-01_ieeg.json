@@ -7,7 +7,8 @@
   "HardwareFilters": "n/a",
   "iEEGReference": "n/a (not stated in the release)",
   "iEEGPlacementScheme": "single intraoperative ECoG channel (location not stated in the release)",
-  "ElectricalStimulation": false,
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "Direct cortical stimulation was delivered by the surgeon at an audio go/stimulate cue during some of the hand trials (Taquet et al. 2023, PLoS One 18:e0283460, doi:10.1371/journal.pone.0283460: example trials with cortical stimulation in Figs 3 and 4; the hypothesis tested was that different stimulation parameters affect task performance). The release does not say which TTL windows include stimulation, nor the stimulation parameters or site.",
   "RecordingType": "continuous",
   "SamplingFrequency": 1000.0,
   "RecordingDuration": 5729.0,
@@ -17,5 +18,7 @@
   "EEGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "TriggerChannelCount": 1,
+  "Manufacturer": "Nihon Kohden",
+  "ManufacturersModelName": "EEG-1200AA"
 }
