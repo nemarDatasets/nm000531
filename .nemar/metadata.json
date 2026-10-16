@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Taquet-2023-synchronization-10.1371/journal.pone.0283460",
-  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the participant performed hand movement trials. It includes one ECoG channel and a TTL synchronization line sampled at 1 kHz over approximately 5729 seconds, together with 36 TTL windows and the first TTL spike drop annotated as events. The data were converted to BrainVision format from the original figshare release.",
-  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during an awake craniotomy with hand trials. The released MAT file was converted to a single BrainVision float32 run, with TTL window start and end samples encoded as events. Electrode location, reference, and filter details were not provided in the release.",
+  "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (Taquet-2023-synchronization-10.1371/journal.pone.0283460)",
+  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the patient performed hand trials. It includes one ECoG channel and a TTL synchronization line sampled at 1 kHz over about 5729 seconds. The 36 TTL windows and the first TTL spike drop are provided as events, and the data are converted to BIDS in BrainVision format.",
+  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during hand trials in an awake craniotomy. The original MAT file was converted to a single BrainVision float32 run, with TTL window start and end samples encoded as events. Electrode location, reference and filter details are not available in the release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,6 +20,9 @@
   "keywords": [
     {
       "term": "electrocorticography"
+    },
+    {
+      "term": "ECoG"
     },
     {
       "term": "awake craniotomy"
@@ -69,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8808e5defbd82848014ec3f57368f39baf31c0f528fd17c18dedadcaf0da329a"
+  "source_hash": "fdcbf8a31ba026be4cba829bdd804f67264cb5c9ac1fc0ac7aa87990198b8bb0"
 }
