@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (Taquet-2023-synchronization-10.1371/journal.pone.0283460)",
-  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the patient performed hand trials. It includes one ECoG channel and a TTL synchronization line sampled at 1 kHz over about 5729 seconds. The 36 TTL windows and the first TTL spike drop are provided as events, and the data are converted to BIDS in BrainVision format.",
-  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during hand trials in an awake craniotomy. The original MAT file was converted to a single BrainVision float32 run, with TTL window start and end samples encoded as events. Electrode location, reference and filter details are not available in the release.",
+  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the patient performed hand trials. It includes one ECoG channel and a TTL synchronization line, sampled at 1 kHz over about 5729 s. Thirty-six TTL windows are provided as events. Direct cortical stimulation was applied during some trials. The data accompany work on synchronizing kinetic and kinematic hand tasks with ECoG and cortical stimulation.",
+  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during hand trials in an awake craniotomy and converted to a single BrainVision float32 run. TTL window start and end samples and the first TTL spike drop are encoded as events. Direct cortical stimulation was applied during some trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,6 @@
       "term": "electrocorticography"
     },
     {
-      "term": "ECoG"
-    },
-    {
       "term": "awake craniotomy"
     },
     {
@@ -35,6 +32,9 @@
     },
     {
       "term": "TTL synchronization"
+    },
+    {
+      "term": "direct cortical stimulation"
     }
   ],
   "related_identifiers": [
@@ -51,6 +51,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000531",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0283460",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -72,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fdcbf8a31ba026be4cba829bdd804f67264cb5c9ac1fc0ac7aa87990198b8bb0"
+  "source_hash": "3bb489afbcf69b9b53f568cf694b4d89d91f03f67d84c5a1293b315c014a89e0"
 }
