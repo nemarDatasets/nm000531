@@ -9,6 +9,9 @@ Direct cortical stimulation was applied during some hand trials (Taquet et al. 2
 Figs 3-4), so `ElectricalStimulation` is true. The release does not say which TTL windows include stimulation or with which
 parameters.
 
+The single released ECoG contact picked up the stimulation artefact: in `ttl_window` rows 8-36 (from 4922 s) its spectrum has sharp
+peaks at 90, 100, 120 or 200 Hz (30-1,900 times the neighbouring band; at most 7 times in rows 1-7), so these windows are artefact-contaminated.
+
 Not in the release: electrode location, reference, filters, stimulation parameters, participant age/sex, line frequency (n/a). The figshare description refers to a
 readme with variable contents that is not among the released files. MAT header export date in sourcedata set to day 01. String scan flags: 1.
 Licence CC BY 4.0 (figshare record).
