@@ -1,13 +1,14 @@
-# The released ECoG contact carries the stimulation artefact in `ttl_window` rows 8-36
+# Narrow-band spectral peaks in the ECoG channel during `ttl_window` rows 8-36
 
-**Claim**: README: the released ECoG contact carries the stimulation artefact. In `ttl_window` rows 8-36 (from 4922 s) its
-spectrum has sharp peaks at 90, 100, 120 or 200 Hz, the highest 29-1,726 times the neighbouring band; at most 3.8 times in rows 1-7.
+**Claim**: README: in `ttl_window` rows 8-36 (from 4922 s) the ECoG spectrum has narrow-band peaks at 90, 100, 120 or 200 Hz,
+the highest 29-1,726 times the band 3-10 Hz away; at most 3.8 times in rows 1-7.
 
 **Source**
-- NEMAR nm000531 `origin/main` `2af5b60c3fea29d810cb818c1d75cdd559ec410e` (identical at PR head
-  `a99531508a426d4b32535b94bd997a5f7f3ab003`): `sub-01/ieeg/sub-01_task-handmotor_run-01_ieeg.eeg`, `.vhdr`, `.vmrk`,
-  `_events.tsv` and `_channels.tsv`. The `.eeg` and `.vhdr` were fetched from the NEMAR S3 remote by annex key; for all 5 files
-  the sha256 equals the SHA256E git-annex key or the bytes equal the git blob, at both commits.
+- NEMAR nm000531 `origin/main` `2af5b60c3fea29d810cb818c1d75cdd559ec410e` (identical at PR commit
+  `a99531508a426d4b32535b94bd997a5f7f3ab003`; no commit of this PR changes a data file):
+  `sub-01/ieeg/sub-01_task-handmotor_run-01_ieeg.eeg`, `.vhdr`, `.vmrk`, `_events.tsv` and `_channels.tsv`. The `.eeg` and
+  `.vhdr` were fetched from the NEMAR S3 remote by annex key; for all 5 files the sha256 equals the SHA256E git-annex key or
+  the bytes equal the git blob, at both commits.
 - Upstream: figshare 22056560 `ECoG_TTL.mat`; the converter (`code/c1014s7_conv_l61.py`) writes `chEEG` unscaled as float32 and the
   36 `TTLwindow` rows as `ttl_window` events (`sample` and `end_sample` = release index - 1).
 
@@ -66,5 +67,6 @@ rows 1-7, rounded to 0.1.
 
 **Coverage**: 36 of 36 `ttl_window` rows of the dataset's one recording (all samples of each window).
 
-Reproduce: `python code/receipts/2026-10-22_stim-artefact-contact.py <nm000531 root>` (Python 3.12.15, MNE 1.13.2, numpy 2.5.4,
-scipy 1.18.1, pandas 3.1.0); Slurm job 13455583.
+Reproduce: `python code/receipts/2026-10-22_ttl-window-spectral-peaks.py <nm000531 root>` (Python 3.12.15, MNE 1.13.2, numpy
+2.5.4, scipy 1.18.1, pandas 3.1.0); Slurm job 13455583, run with the same script bytes under its earlier name
+`2026-10-22_stim-artefact-contact.py`.
