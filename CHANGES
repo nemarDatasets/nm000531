@@ -1,3 +1,6 @@
+1.0.3 2026-10-30
+  - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement (fixall-A). Data files unchanged.
+
 1.0.2 2026-10-21
   - README: narrow-band spectral peaks at 90, 100, 120 or 200 Hz in the ECoG channel during ttl_window rows 8-36. Data files
     unchanged.

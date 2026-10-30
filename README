@@ -16,3 +16,11 @@ times the median of the band 3-10 Hz away, Welch 2 s); in rows 1-7 this ratio is
 Not in the release: electrode location, reference, filters, stimulation parameters, participant age/sex, line frequency (n/a). The figshare description refers to a
 readme with variable contents that is not among the released files. MAT header export date in sourcedata set to day 01. String scan flags: 1.
 Licence CC BY 4.0 (figshare record).
+
+## Ethics
+
+From the article (Methods): Taquet L, Conway BJ, Boerger TF, Young SC, Schwartz S, Schmit BD, Krucoff MO (2023). Synchronization of kinetic and kinematic hand tasks with electrocorticography and cortical stimulation during awake craniotomies. PLoS One 18(3): e0283460, doi:10.1371/journal.pone.0283460 (PMC10042330):
+
+> The protocol was developed as part of a study approved by the Medical College of Wisconsin and Froedtert Hospitals IRB with the identifier PRO00040251. Written consent was received by participants.
+
+`EthicsApprovals` in dataset_description.json gives the board and protocol number as printed there.
