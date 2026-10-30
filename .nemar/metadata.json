@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (Taquet-2023-synchronization-10.1371/journal.pone.0283460)",
-  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the patient performed hand trials. It includes one ECoG channel and a TTL synchronization line, sampled at 1 kHz over about 5729 s. Thirty-six TTL windows are provided as events. Direct cortical stimulation was applied during some trials. The data accompany work on synchronizing kinetic and kinematic hand tasks with ECoG and cortical stimulation.",
-  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during hand trials in an awake craniotomy and converted to a single BrainVision float32 run. TTL window start and end samples and the first TTL spike drop are encoded as events. Direct cortical stimulation was applied during some trials.",
+  "description": "A single intraoperative electrocorticography (ECoG) recording acquired during an awake craniotomy while the patient performed hand trials. It contains one ECoG channel and a TTL synchronization line sampled at 1 kHz over about 5729 s, converted to BrainVision format. Thirty-six TTL windows are provided as events to align kinetic and kinematic hand tasks with the neural signal. Direct cortical stimulation was applied during some trials.",
+  "methods_description": "One ECoG channel (chEEG) and a TTL sync line were recorded at 1 kHz during an awake craniotomy with hand trials. Release signals were converted to a single BrainVision float32 run, with TTLwindow start/end samples and the first TTL spike drop stored as events. Direct cortical stimulation was applied during some trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,9 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "awake craniotomy"
@@ -34,7 +36,7 @@
       "term": "TTL synchronization"
     },
     {
-      "term": "direct cortical stimulation"
+      "term": "cortical stimulation"
     }
   ],
   "related_identifiers": [
@@ -71,11 +73,12 @@
     ".eeg",
     ".json",
     ".mat",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3bb489afbcf69b9b53f568cf694b4d89d91f03f67d84c5a1293b315c014a89e0"
+  "source_hash": "e322dec9e7ac0549669ebdf306bdc63f28798692cba53634d91aa9d8e993683a"
 }
