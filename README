@@ -17,6 +17,25 @@ Not in the release: electrode location, reference, filters, stimulation paramete
 readme with variable contents that is not among the released files. MAT header export date in sourcedata set to day 01. String scan flags: 1.
 Licence CC BY 4.0 (figshare record).
 
+## Hand kinematics (CyberGlove, added in 1.0.3)
+The authors released the glove data as a separate figshare item, "CyberGlove MATLAB Kinematic Data"
+(doi:10.6084/m9.figshare.22009292, CC BY 4.0, same authors): 37 MAT files, one per hand-task window, named
+`AWAKE001_<mm>_<ss>_<stimulation><movement><repetition>.mat`. They are now included:
+- `sourcedata/figshare-22009292/`: the 37 release files, unchanged except the MAT text-header creation date (day set to 01);
+  `DEIDENTIFICATION_MANIFEST.tsv` lists the figshare md5 and the sha256 before and after.
+- `sub-01/beh/sub-01_task-handmotor_acq-<movement><stimulation>_run-<repetition>_beh.tsv`: the release `angles_deg` matrix
+  (23 CyberGlove III joint angles in degrees, unfiltered, values unchanged) as columns `angle01`-`angle23`, plus
+  `release_time`, the release's per-sample `data_time` string (time of day as stored by the authors' MATLAB acquisition).
+  `<stimulation>` is `nostim` for the file-name token `n` and `stim<f>hz` for the tokens 10, 30, 60 and 100 (the figshare
+  description: "kinematic joint angle data from an awake craniotomy paired with varied stimulation frequencies"); movement
+  tokens Index, HOC, MVC and Pinch are kept as released. The release names no joints; 90 Hz is the glove rate stated in the
+  article, not a release value. The release also has `angles` (radians), filtered copies (`*_f`) and `rawData` (sensor
+  counts); these stay in the MAT files.
+- The glove has no TTL input (article), so these files are not time-locked to the ECoG run: there are 37 glove files and 36
+  `ttl_window` rows, and the release gives no mapping between them. The TekScan pressure data are not in any public release
+  found (figshare search, Oct 2026).
+Conversion: `code/fa_cyberglove_beh.py`.
+
 ## Ethics
 
 From the article (Methods): Taquet L, Conway BJ, Boerger TF, Young SC, Schwartz S, Schmit BD, Krucoff MO (2023). Synchronization of kinetic and kinematic hand tasks with electrocorticography and cortical stimulation during awake craniotomies. PLoS One 18(3): e0283460, doi:10.1371/journal.pone.0283460 (PMC10042330):
