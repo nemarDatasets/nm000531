@@ -36,5 +36,5 @@
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
