@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials (Taquet-2023-synchronization-10.1371/journal.pone.0283460)",
-  "description": "Intraoperative electrocorticography (a single ECoG channel) recorded with a TTL synchronization line during hand trials in an awake craniotomy, sampled at 1 kHz for about 5729 s. The dataset includes 36 TTL windows marking hand-task trials, some with direct cortical stimulation. It also includes 23-joint CyberGlove hand kinematic data from 37 task windows, recorded without and with stimulation at several frequencies. The data support work on synchronizing kinetic and kinematic hand tasks with ECoG and cortical stimulation.",
-  "methods_description": "One intraoperative ECoG channel and a TTL sync line were recorded at 1 kHz during an awake craniotomy with hand trials. Direct cortical stimulation was applied during some trials. Hand kinematics were recorded with a 23-sensor CyberGlove III, which has no TTL input, so the glove files are not time-locked to the ECoG run. The released MAT data were converted to BrainVision format (ECoG/TTL) and TSV files (glove joint angles).",
+  "description": "Single-channel intraoperative electrocorticography (ECoG) recorded during an awake craniotomy, together with a TTL synchronization line, during hand motor and force tasks. Some trials included direct cortical stimulation. The dataset also includes CyberGlove joint-angle kinematics and TekScan F-Socket force data from the same deposit, in BIDS format. It supports work on synchronizing kinetic and kinematic hand tasks with ECoG and cortical stimulation.",
+  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz for 5729 s during an awake craniotomy, with 36 TTL-marked task windows. Hand kinematics were captured with a 23-joint CyberGlove III (90 Hz). Hand kinetics were captured with a TekScan F-Socket force mat (200 Hz). Direct cortical stimulation at 10, 30, 60 and 100 Hz was applied during some trials. Release MAT files were converted to BrainVision and BIDS TSV formats.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "awake craniotomy"
     },
     {
-      "term": "intraoperative recording"
+      "term": "intraoperative monitoring"
     },
     {
       "term": "hand movement"
@@ -39,7 +39,7 @@
       "term": "cortical stimulation"
     },
     {
-      "term": "hand kinematics"
+      "term": "CyberGlove kinematics"
     }
   ],
   "related_identifiers": [
@@ -67,6 +67,31 @@
       "identifier": "10.6084/m9.figshare.22009292",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22009292.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22056563.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22056572.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22056563",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22056572",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -76,7 +101,7 @@
     "ieeg"
   ],
   "sizes": [
-    "98.15 MB (4 files)"
+    "266 MB (20 files)"
   ],
   "formats": [
     ".eeg",
@@ -85,9 +110,10 @@
     ".md",
     ".py",
     ".tsv",
+    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c637eae29474f79847279a225e9013c93917142ee421d14268d5988dc3d6c555"
+  "source_hash": "956e980e68cd866d93e6dca0816286df8057184da844541cec306e188edef168"
 }
