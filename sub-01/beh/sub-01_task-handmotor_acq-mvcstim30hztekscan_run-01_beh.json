@@ -1,0 +1,20 @@
+{
+  "TaskName": "handmotor",
+  "Description": "TekScan F-Socket summed force of one kinetic hand-task window, from the release file 30MVC1_A10_M.mat (figshare 22056563, variables frame, frameST and sumF; copied unchanged). The per-sensor maps (data, data_f) and the authors' derived variables are in the MAT file.",
+  "ReleaseFile": "sourcedata/figshare-22056563/30MVC1_A10_M.mat",
+  "Stimulation": "30 Hz (release file-name token)",
+  "Movement": "MVC (release file-name token)",
+  "Repetition": 1,
+  "SamplingFrequency": 200,
+  "SamplingFrequencyNote": "TekScan F-Socket rate stated in Taquet et al. 2023 (Fig 1 legend: 'force recordings of hand grips at 200 Hz'); the release states none.",
+  "frame": {
+    "Description": "release variable frame (frame number within the file, 1-based as released)"
+  },
+  "frameST": {
+    "Description": "release variable frameST, as released (the release does not define it)"
+  },
+  "sum_force": {
+    "Description": "release variable sumF; deposit ReadMe: 'force summed across mat across task time'. The release states no unit.",
+    "Units": "n/a"
+  }
+}

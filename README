@@ -13,8 +13,9 @@ In `ttl_window` rows 8-36 (from 4922 s) the ECoG spectrum has narrow-band peaks 
 times the median of the band 3-10 Hz away, Welch 2 s); in rows 1-7 this ratio is at most 3.8 (method in
 `code/receipts/2026-10-22_ttl-window-spectral-peaks.md`).
 
-Not in the release: electrode location, reference, filters, stimulation parameters, participant age/sex, line frequency (n/a). The figshare description refers to a
-readme with variable contents that is not among the released files. MAT header export date in sourcedata set to day 01. String scan flags: 1.
+Not in the release: electrode location, reference, filters, stimulation parameters, participant age/sex, line frequency (n/a). The readme with variable contents that the figshare description refers to is a separate public figshare item of the
+same deposit, `ReadMe.txt` (doi:10.6084/m9.figshare.22056572, CC BY 4.0); it is included unchanged since 1.0.4
+(`sourcedata/figshare-22056572/`). MAT header export date in sourcedata set to day 01. String scan flags: 1.
 Licence CC BY 4.0 (figshare record).
 
 ## Hand kinematics (CyberGlove, added in 1.0.3)
@@ -32,9 +33,29 @@ The authors released the glove data as a separate figshare item, "CyberGlove MAT
   article, not a release value. The release also has `angles` (radians), filtered copies (`*_f`) and `rawData` (sensor
   counts); these stay in the MAT files.
 - The glove has no TTL input (article), so these files are not time-locked to the ECoG run: there are 37 glove files and 36
-  `ttl_window` rows, and the release gives no mapping between them. The TekScan pressure data are not in any public release
-  found (figshare search, Oct 2026).
+  `ttl_window` rows. The deposit ReadMe (added in 1.0.4) says that the TTL windows correspond to the CyberGlove
+  files by task name and timestamp, with one example (the fourth TTL window is `nHOC2`, the fourth glove file in time
+  order). It does not say which of the 37 files has no TTL window, so no per-window mapping is written here.
+  (Corrected in 1.0.4: 1.0.3 said that the release gives no mapping and that the TekScan data were not public.)
 Conversion: `code/fa_cyberglove_beh.py`.
+
+## Hand kinetics (TekScan, added in 1.0.4)
+The authors released the force-mat data as a separate public figshare item of the same deposit, "Tekscan FSocket Kinetic
+Data" (doi:10.6084/m9.figshare.22056563, v1, CC BY 4.0, same seven authors): 16 MAT files, one per kinetic task window
+(MVC = squeeze, Pinch; two repetitions each) at no stimulation and at 10, 30 and 60 Hz, named
+`<stimulation><movement><repetition>_A<nn>_M.mat` (the `A<nn>` token is not explained in the release). They are now included:
+- `sourcedata/figshare-22056563/`: the 16 release files, unchanged except the MAT text-header creation date (day set to 01);
+  `DEIDENTIFICATION_MANIFEST.tsv` lists the figshare md5 and the sha256 before and after.
+- `sub-01/beh/sub-01_task-handmotor_acq-<movement><stimulation>tekscan_run-<repetition>_beh.tsv`: the release `frame`,
+  `frameST` and `sumF` (as `sum_force`; the deposit ReadMe: "force summed across mat across task time") per frame, values
+  unchanged. The release states no force unit (`n/a`). 200 Hz is the F-Socket rate stated in the article (Fig 1 legend),
+  not a release value. The per-sensor maps `data` and `data_f` (ReadMe: "filtered pressure/force at each sensor across task
+  time") and the authors' derived variables (`dat2d`, `pcaDat`, `datfilt`, `datmu`, `datSTD`, `datCV`) stay in the MAT files.
+- The article says the TekScan recording received the TTL pulse, but the release files hold only the task window and no
+  TTL channel, and the release maps no TekScan file to a `ttl_window` row; these tables are therefore not time-locked to
+  the ECoG run here.
+- `sourcedata/figshare-22056572/ReadMe.txt`: the deposit ReadMe (doi:10.6084/m9.figshare.22056572, CC BY 4.0), unchanged.
+Conversion: `code/jn1102_tekscan_beh.py`.
 
 ## Ethics
 

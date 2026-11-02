@@ -1,3 +1,11 @@
+1.0.4 Nov 2026
+  - Added the public TekScan kinetic item (figshare 22056563, CC BY 4.0): 16 release MAT files under
+    sourcedata/figshare-22056563 (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release
+    frame, frameST and sumF; and the deposit ReadMe (figshare 22056572) under sourcedata/figshare-22056572.
+  - README corrected: 1.0.3 said the TekScan data and the readme were not public, and that the release gives no mapping
+    between glove files and TTL windows (the ReadMe states one by task name and timestamp; reported by Julien Gadonneix,
+    nm000531 issue #2). Code: code/jn1102_tekscan_beh.py.
+
 1.0.3 2026-10-30
   - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement (fixall-A). Data files unchanged.
   - Hand kinematics added from figshare 22009292 (CC BY 4.0): 37 release MAT files under sourcedata/figshare-22009292 (MAT
