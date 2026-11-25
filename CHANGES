@@ -1,3 +1,6 @@
+1.0.5 2026-11-25
+  - Removed trailing citation slug from dataset_description.json Name (now 'ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials'); DOI and citation fields preserved unchanged.
+
 1.0.4 Nov 2026
   - Added the public TekScan kinetic item (figshare 22056563, CC BY 4.0): 16 release MAT files under
     sourcedata/figshare-22056563 (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release
