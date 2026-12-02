@@ -7,8 +7,13 @@
   "Repetition": 2,
   "SamplingFrequency": 90,
   "SamplingFrequencyNote": "CyberGlove III rate stated in Taquet et al. 2023 (Fig 1 legend); the release states none.",
-  "release_time": {
-    "Description": "release data_time string of the sample (time of day as stored by the authors' MATLAB acquisition; no date). Format as released."
+  "elapsed_time_s": {
+    "Description": "Elapsed time in seconds from the first sample of this CyberGlove task window (computed from the source 90 Hz data_time field; acquisition clock time-of-day removed).",
+    "Units": "s"
+  },
+  "session_elapsed_time_s": {
+    "Description": "Elapsed time in seconds from the earliest sample across the 37 CyberGlove task windows, preserving relative chronological order without retaining wall-clock time-of-day.",
+    "Units": "s"
   },
   "angle01": {
     "Description": "CyberGlove III joint angle column 1 of the release angles_deg (the release names no joints)",

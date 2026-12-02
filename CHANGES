@@ -1,3 +1,9 @@
+1.0.7 2026-12-02
+  - code/conversion_report.json and README: resolved the single original privacy-screen string flag (MATLAB 5.0 file-creation header timestamp of ECoG_TTL.mat, already coarsened to day 01 in sourcedata/) without reproducing the raw timestamp value, and documented the identifier review of all 54 MAT files and BrainVision headers (0 participant identifiers).
+  - sub-01/beh/*_beh.tsv and *_beh.json (37 CyberGlove files): replaced wall-clock acquisition time-of-day (release_time) with elapsed_time_s (within-window elapsed seconds) and session_elapsed_time_s (elapsed seconds from earliest CyberGlove sample), preserving relative timing without retaining clock time-of-day.
+  - dataset_description.json and README: retained source-anchored Name ECoG+TTL (figshare 22056560), added Conversion section, and removed false no-licence boilerplate for CC-BY-4.0.
+  - Version set to 1.0.7 (was 1.0.6).
+
 1.0.6 2026-12-02
   - Enrichment: Name 'ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials' -> author title.
   - Enrichment: README citation section.

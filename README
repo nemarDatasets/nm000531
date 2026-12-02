@@ -15,7 +15,7 @@ times the median of the band 3-10 Hz away, Welch 2 s); in rows 1-7 this ratio is
 
 Not in the release: electrode location, reference, filters, stimulation parameters, participant age/sex, line frequency (n/a). The readme with variable contents that the figshare description refers to is a separate public figshare item of the
 same deposit, `ReadMe.txt` (doi:10.6084/m9.figshare.22056572, CC BY 4.0); it is included unchanged since 1.0.4
-(`sourcedata/figshare-22056572/`). MAT header export date in sourcedata set to day 01. String scan flags: 1.
+(`sourcedata/figshare-22056572/`). MAT header export dates in sourcedata are coarsened to day 01. The single original conversion-report string flag was the MATLAB 5.0 file-creation header timestamp of ECoG_TTL.mat (no participant identifier; day coarsened to 01; value removed from code/conversion_report.json). All 54 retained MAT files and the BrainVision recording were reviewed for identifiers and contain only signal, kinematic, kinetic, and timing arrays (0 participant identifiers).
 Licence CC BY 4.0 (figshare record).
 
 ## Hand kinematics (CyberGlove, added in 1.0.3)
@@ -26,7 +26,7 @@ The authors released the glove data as a separate figshare item, "CyberGlove MAT
   `DEIDENTIFICATION_MANIFEST.tsv` lists the figshare md5 and the sha256 before and after.
 - `sub-01/beh/sub-01_task-handmotor_acq-<movement><stimulation>_run-<repetition>_beh.tsv`: the release `angles_deg` matrix
   (23 CyberGlove III joint angles in degrees, unfiltered, values unchanged) as columns `angle01`-`angle23`, plus
-  `release_time`, the release's per-sample `data_time` string (time of day as stored by the authors' MATLAB acquisition).
+  `elapsed_time_s` (elapsed seconds from the start of each task window) and `session_elapsed_time_s` (elapsed seconds from the earliest CyberGlove sample across the 37 windows), derived from the source 90 Hz `data_time` field so wall-clock acquisition time-of-day is not retained in the BIDS tables.
   `<stimulation>` is `nostim` for the file-name token `n` and `stim<f>hz` for the tokens 10, 30, 60 and 100 (the figshare
   description: "kinematic joint angle data from an awake craniotomy paired with varied stimulation frequencies"); movement
   tokens Index, HOC, MVC and Pinch are kept as released. The release names no joints; 90 Hz is the glove rate stated in the
@@ -67,13 +67,19 @@ From the article (Methods): Taquet L, Conway BJ, Boerger TF, Young SC, Schwartz 
 
 ## Citation and contact
 
-Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian Schmit, Max Krucoff. "ECoG+TTL (figshare 22056560)". https://doi.org/10.6084/m9.figshare.22056560.v1. This deposit is a signal-identical BIDS conversion of that release.
+Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian Schmit, Max Krucoff (2023). "ECoG+TTL". Figshare, https://doi.org/10.6084/m9.figshare.22056560.v1 (CC-BY-4.0), with companion items 10.6084/m9.figshare.22009292.v1 (CyberGlove), 10.6084/m9.figshare.22056563.v1 (TekScan), and 10.6084/m9.figshare.22056572.v1 (ReadMe), and article Taquet et al. (2023), PLoS One, https://doi.org/10.1371/journal.pone.0283460. This deposit is a signal-identical BIDS conversion of those releases.
+
+## Conversion
+
+- iEEG/TTL (`sub-01/ieeg/`): converted from `ECoG_TTL.mat` via `code/c1014s7_conv_l61.py` into one float32 BrainVision run (1 kHz, 5729 s, values unscaled) with `TTLwindow` events.
+- Behavioral tables (`sub-01/beh/`): 37 CyberGlove kinematic tables (`code/fa_cyberglove_beh.py`, with acquisition clock time-of-day replaced by `elapsed_time_s` and `session_elapsed_time_s` in version 1.0.7) and 16 TekScan kinetic tables (`code/jn1102_tekscan_beh.py`).
+- Identifier review: all 54 MAT files under `sourcedata/` and the BrainVision header/marker files were inspected and contain no participant identifiers.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching all four cited Figshare v1 releases (CC-BY-4.0).
 - Ethics approvals recorded in dataset_description.json: Medical College of Wisconsin and Froedtert Hospitals IRB, identifier PRO00040251.
 
 ## At a glance
 
-- 1 participant(s); task(s): handmotor (conversion is signal-identical; details in Conversion below).
+- 1 participant(s); 1 BrainVision iEEG recording (2 channels: ECoG, TTL; 1000 Hz) and 53 behavioral tables (37 CyberGlove, 16 TekScan); task(s): handmotor (conversion is signal-identical; details in Conversion above).

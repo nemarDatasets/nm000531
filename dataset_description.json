@@ -54,7 +54,7 @@
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
     "Medical College of Wisconsin and Froedtert Hospitals IRB, identifier PRO00040251"
   ]
