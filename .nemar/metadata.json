@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials",
-  "description": "Single-channel intraoperative electrocorticography (ECoG) with a TTL synchronization line, recorded at 1 kHz for about 5729 s during an awake craniotomy with hand tasks. Direct cortical stimulation was applied during some trials. The dataset also includes CyberGlove joint-angle kinematics and TekScan F-Socket force (kinetic) tables from the same deposit, which are not time-locked to the ECoG run. It supports work on synchronizing hand kinetics and kinematics with ECoG and cortical stimulation.",
-  "methods_description": "One ECoG channel (chEEG) and the TTL line were recorded intraoperatively at 1 kHz and converted to a BrainVision float32 run, with 36 TTL windows as events. Hand kinematics came from a 23-sensor CyberGlove III, with 37 task-window files. Hand kinetics came from a TekScan F-Socket force mat, with 16 files. Tasks were performed at no stimulation and at several stimulation frequencies (10, 30, 60 and 100 Hz).",
+  "title": "ECoG+TTL (figshare 22056560)",
+  "description": "Intraoperative electrocorticography (ECoG) recorded during an awake craniotomy while the participant performed hand tasks, together with a TTL synchronization line. The single ECoG channel and TTL line were sampled at 1 kHz over 5729 s. The BIDS conversion also includes CyberGlove kinematic and TekScan kinetic hand data from the same deposit, with TTL windows marked as events. Direct cortical stimulation was applied during some trials.",
+  "methods_description": "One ECoG channel (chEEG) and a TTL sync line were recorded at 1 kHz during an awake craniotomy with hand trials. They were converted to a single BrainVision float32 run, and 36 TTL windows were written as events. Hand kinematics were recorded with a CyberGlove III (23 joint angles) and kinetics with a TekScan F-Socket force mat, during varied cortical stimulation frequencies (none, 10, 30, 60, 100 Hz).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,12 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
     },
     {
       "term": "awake craniotomy"
@@ -31,15 +36,10 @@
       "term": "hand movement"
     },
     {
-      "term": "TTL synchronization"
-    },
-    {
       "term": "cortical stimulation"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "TTL synchronization"
     }
   ],
   "related_identifiers": [
@@ -115,5 +115,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "180d5646521d5e513c840cc783c941c1be4cb2ebea994e718617feaf40956ad7"
+  "source_hash": "356bb9f888938f87d1d6baad6af7d8f672028b7f93dafd9eb041cae4fd182c41"
 }
