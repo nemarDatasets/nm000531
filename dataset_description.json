@@ -1,5 +1,5 @@
 {
-  "Name": "ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials",
+  "Name": "ECoG+TTL (figshare 22056560)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -54,7 +54,7 @@
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "Medical College of Wisconsin and Froedtert Hospitals IRB, identifier PRO00040251"
   ]
