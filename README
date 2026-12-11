@@ -67,7 +67,7 @@ From the article (Methods): Taquet L, Conway BJ, Boerger TF, Young SC, Schwartz 
 
 ## Citation and contact
 
-Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian Schmit, Max Krucoff (2023). "ECoG+TTL". Figshare, https://doi.org/10.6084/m9.figshare.22056560.v1 (CC-BY-4.0), with companion items 10.6084/m9.figshare.22009292.v1 (CyberGlove), 10.6084/m9.figshare.22056563.v1 (TekScan), and 10.6084/m9.figshare.22056572.v1 (ReadMe), and article Taquet et al. (2023), PLoS One, https://doi.org/10.1371/journal.pone.0283460. This deposit is a signal-identical BIDS conversion of those releases.
+Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian Schmit, Max Krucoff (2023). "ECoG+TTL". Figshare, https://doi.org/10.6084/m9.figshare.22056560.v1 (CC-BY-4.0), with companion items 10.6084/m9.figshare.22009292.v1 (CyberGlove), 10.6084/m9.figshare.22056563.v1 (TekScan), and 10.6084/m9.figshare.22056572.v1 (ReadMe), and article Taquet et al. (2023), PLoS One, https://doi.org/10.1371/journal.pone.0283460. This deposit is a BIDS-converted BIDS conversion of those releases.
 
 ## Conversion
 
@@ -82,4 +82,4 @@ Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian S
 
 ## At a glance
 
-- 1 participant(s); 1 BrainVision iEEG recording (2 channels: ECoG, TTL; 1000 Hz) and 53 behavioral tables (37 CyberGlove, 16 TekScan); task(s): handmotor (conversion is signal-identical; details in Conversion above).
+- 1 participant(s); 1 BrainVision iEEG recording (2 channels: ECoG, TTL; 1000 Hz) and 53 behavioral tables (37 CyberGlove, 16 TekScan); task(s): handmotor (conversion is BIDS-converted; details in Conversion above).
