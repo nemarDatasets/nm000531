@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL (figshare 22056560)",
-  "description": "Intraoperative electrocorticography (ECoG) recorded during an awake craniotomy, with a TTL synchronization line used to time-lock hand motor tasks. The recording is a single channel sampled at 1 kHz over about 5729 s, with 36 TTL-defined task windows. Direct cortical stimulation was applied during some trials. Companion CyberGlove kinematic and TekScan kinetic hand data from the same deposit are included as behavioral tables.",
-  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz during an awake craniotomy with hand tasks. They were converted to a single BrainVision float32 run with TTL window start and end samples as events. CyberGlove joint angles (23 joints, 90 Hz) and TekScan F-Socket force data were released separately and converted to behavioral TSV tables.",
+  "description": "Intraoperative electrocorticography (ECoG) recorded during an awake craniotomy in one participant performing hand motor tasks, with a TTL synchronization line. The recording (5729 s at 1 kHz) is accompanied by TTL window events and BIDS-formatted behavioral tables of CyberGlove joint-angle kinematics and TekScan F-Socket kinetics, some trials under direct cortical stimulation. The dataset supports work on synchronizing kinetic and kinematic hand measures with ECoG and cortical stimulation.",
+  "methods_description": "One ECoG channel and a TTL sync line were recorded intraoperatively at 1 kHz during hand tasks in an awake craniotomy and converted to a BrainVision float32 run, with TTL windows as events. Hand kinematics were captured with a 23-joint CyberGlove III (about 90 Hz) and kinetics with a TekScan F-Socket force mat (about 200 Hz), across no-stimulation and 10, 30, 60 and 100 Hz cortical stimulation conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "awake craniotomy"
     },
     {
-      "term": "intraoperative monitoring"
+      "term": "intraoperative recording"
     },
     {
       "term": "hand movement"
@@ -103,6 +103,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -113,5 +114,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "77dfcd7ebfc8a38efe6c70a8dcd9623a9a42ff3d9011049e543fa608d2d9cc0b"
+  "source_hash": "c4ca84271d3e7d7f0234669dc5336b13879ab0bf91b905f2a348b67a8ecdab91"
 }
