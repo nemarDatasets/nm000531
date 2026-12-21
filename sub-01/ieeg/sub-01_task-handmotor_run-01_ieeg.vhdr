@@ -1,5 +1,5 @@
 Brain Vision Data Exchange Header File Version 1.0
-; c1014s7_conv_l61.py: ECoG_TTL.mat chEEG/TTL float64 -> float32, unscaled
+; ecog_ttl_conversion.py: ECoG_TTL.mat chEEG/TTL float64 -> float32, unscaled
 
 [Common Infos]
 Codepage=UTF-8

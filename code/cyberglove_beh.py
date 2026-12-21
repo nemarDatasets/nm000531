@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """nm000531: add the CyberGlove kinematic release (figshare 22009292, CC BY 4.0) to the BIDS tree.
 
-usage: fa_cyberglove_beh.py <release dir with the 37 MAT files + ../files.tsv> <BIDS root>
+usage: cyberglove_beh.py <release dir with the 37 MAT files + ../files.tsv> <BIDS root>
 
 1. sourcedata/figshare-22009292/<file>.mat: the release MAT files, byte-identical except the 116-byte MAT text header,
    where 'Created on: Www Mmm dd hh:mm:ss yyyy' becomes 'Created on: Mmm 01 yyyy [day->01]' (same length;
-   code/b3w3_common.py scrub_mat_header, as for ECoG_TTL.mat). DEIDENTIFICATION_MANIFEST.tsv lists the md5 published by
+   code/bids_helpers.py scrub_mat_header, as for ECoG_TTL.mat). DEIDENTIFICATION_MANIFEST.tsv lists the md5 published by
    figshare, the sha256 of the original and of the copy.
 2. sub-01/beh/sub-01_task-handmotor_acq-<movement><stim>_run-<n>_beh.tsv (+ one .json per file): the release
    `angles_deg` matrix (samples x 23 CyberGlove III joint angles, degrees, unfiltered as released) as columns

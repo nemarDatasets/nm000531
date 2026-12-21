@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""nm000531 issue #2 (Julien Gadonneix, 1 Nov 2026): add the public TekScan kinetic item (figshare 22056563, CC BY 4.0)
+"""Add the public TekScan kinetic item (figshare 22056563, CC BY 4.0)
 and the deposit ReadMe (figshare 22056572, CC BY 4.0) the same way the CyberGlove item (22009292) was added in 1.0.3, and
 correct the README statements that said neither was public.
 
-usage: jn531_tekscan_build.py <stage dir (from jn531_stage.py)> <BIDS repo work tree>
+usage: tekscan_beh.py <stage dir> <BIDS repo work tree>
 
 1. sourcedata/figshare-22056563/<file>.mat: the 16 release MAT files, byte-identical except the 116-byte MAT text header,
    where 'Created on: Www Mmm dd hh:mm:ss yyyy' becomes 'Created on: Mmm 01 yyyy [day->01]' (same length; identical to
-   scrub_mat_header in code/fa_cyberglove_beh.py). DEIDENTIFICATION_MANIFEST.tsv: figshare file id, bytes, figshare md5,
+   scrub_mat_header in code/cyberglove_beh.py). DEIDENTIFICATION_MANIFEST.tsv: figshare file id, bytes, figshare md5,
    sha256 of the original and of the copy.
 2. sourcedata/figshare-22056572/ReadMe.txt: unchanged (md5 = figshare), with a manifest line.
 3. sub-01/beh/sub-01_task-handmotor_acq-<movement><stim>tekscan_run-<n>_beh.tsv (+ .json): per release file, the release
@@ -120,7 +120,7 @@ def main(stage, root, out):
                                         hashlib.sha256(b).hexdigest(), hashlib.sha256(b).hexdigest(), "none"))
     new += [str((rd / "ReadMe.txt").relative_to(root)), str((rd / "DEIDENTIFICATION_MANIFEST.tsv").relative_to(root))]
     # 3. code copy
-    cd = root / "code" / "jn1102_tekscan_beh.py"
+    cd = root / "code" / "tekscan_beh.py"
     shutil.copyfile(__file__, cd); new.append(str(cd.relative_to(root)))
     # 4. README
     rp = root / "README"; t = rp.read_text()
@@ -156,7 +156,7 @@ def main(stage, root, out):
            "  TTL channel, and the release maps no TekScan file to a `ttl_window` row; these tables are therefore not time-locked to\n"
            "  the ECoG run here.\n"
            "- `sourcedata/figshare-22056572/ReadMe.txt`: the deposit ReadMe (doi:10.6084/m9.figshare.22056572, CC BY 4.0), unchanged.\n"
-           "Conversion: `code/jn1102_tekscan_beh.py`.\n")
+           "Conversion: `code/tekscan_beh.py`.\n")
     t = t.replace(old3, sec + old3, 1)
     rp.write_text(t); changed.append("README")
     # CHANGES
@@ -166,8 +166,8 @@ def main(stage, root, out):
          "    sourcedata/figshare-22056563 (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release\n"
          "    frame, frameST and sumF; and the deposit ReadMe (figshare 22056572) under sourcedata/figshare-22056572.\n"
          "  - README corrected: 1.0.3 said the TekScan data and the readme were not public, and that the release gives no mapping\n"
-         "    between glove files and TTL windows (the ReadMe states one by task name and timestamp; reported by Julien Gadonneix,\n"
-         "    nm000531 issue #2). Code: code/jn1102_tekscan_beh.py.\n\n") + c
+         "    between glove files and TTL windows (the ReadMe states one by task name and timestamp).\n"
+         "    Code: code/tekscan_beh.py.\n\n") + c
     cp.write_text(c); changed.append("CHANGES")
     # dataset_description
     dp = root / "dataset_description.json"; dd = json.load(open(dp))
@@ -194,7 +194,7 @@ def main(stage, root, out):
         "16 release MAT files in sourcedata (MAT header date day -> 01; manifest with figshare md5 and sha256), 16 sub-01/beh\n"
         "tekscan tables (frame, frameST, sumF unchanged), ReadMe.txt unchanged. README: the TekScan item and the readme are\n"
         "public (1.0.3 said otherwise); the ReadMe maps TTL windows to glove files by task name and timestamp.\n"
-        "Reported by Julien Gadonneix in nm000531 issue #2. julien-new-1102 lane, Nov 2026.\n")
+        "Build provenance: public source item integration, Nov 2026.\n")
     for b_ in beh:
         print("BEH", *b_)
     print("BUILD_OK new=%d changed=%d annex=%d" % (len(new), len(changed), sum(1 for x in new if x.endswith(".mat"))))

@@ -50,11 +50,11 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "c1014s7_conv_l61.py",
+      "Name": "ecog_ttl_conversion.py",
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "EthicsApprovals": [
     "Medical College of Wisconsin and Froedtert Hospitals IRB, identifier PRO00040251"
   ]

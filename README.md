@@ -37,7 +37,7 @@ The authors released the glove data as a separate figshare item, "CyberGlove MAT
   files by task name and timestamp, with one example (the fourth TTL window is `nHOC2`, the fourth glove file in time
   order). It does not say which of the 37 files has no TTL window, so no per-window mapping is written here.
   (Corrected in 1.0.4: 1.0.3 said that the release gives no mapping and that the TekScan data were not public.)
-Conversion: `code/fa_cyberglove_beh.py`.
+Conversion: `code/cyberglove_beh.py`.
 
 ## Hand kinetics (TekScan, added in 1.0.4)
 The authors released the force-mat data as a separate public figshare item of the same deposit, "Tekscan FSocket Kinetic
@@ -55,7 +55,7 @@ Data" (doi:10.6084/m9.figshare.22056563, v1, CC BY 4.0, same seven authors): 16 
   TTL channel, and the release maps no TekScan file to a `ttl_window` row; these tables are therefore not time-locked to
   the ECoG run here.
 - `sourcedata/figshare-22056572/ReadMe.txt`: the deposit ReadMe (doi:10.6084/m9.figshare.22056572, CC BY 4.0), unchanged.
-Conversion: `code/jn1102_tekscan_beh.py`.
+Conversion: `code/tekscan_beh.py`.
 
 ## Ethics
 
@@ -71,9 +71,9 @@ Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian S
 
 ## Conversion
 
-- iEEG/TTL (`sub-01/ieeg/`): converted from `ECoG_TTL.mat` via `code/c1014s7_conv_l61.py` into one float32 BrainVision run (1 kHz, 5729 s, values unscaled) with `TTLwindow` events.
-- Behavioral tables (`sub-01/beh/`): 37 CyberGlove kinematic tables (`code/fa_cyberglove_beh.py`, with acquisition clock time-of-day replaced by `elapsed_time_s` and `session_elapsed_time_s` in version 1.0.7) and 16 TekScan kinetic tables (`code/jn1102_tekscan_beh.py`).
-- Identifier review: all 54 MAT files under `sourcedata/` and the BrainVision header/marker files were inspected and contain no participant identifiers.
+- iEEG/TTL (`sub-01/ieeg/`): converted from `ECoG_TTL.mat` via `code/ecog_ttl_conversion.py` into one float32 BrainVision run (1 kHz, 5729 s, values unscaled) with `TTLwindow` events.
+- Behavioral tables (`sub-01/beh/`): 37 CyberGlove kinematic tables (`code/cyberglove_beh.py`, with acquisition clock time-of-day replaced by `elapsed_time_s` and `session_elapsed_time_s` in version 1.0.7) and 16 TekScan kinetic tables (`code/tekscan_beh.py`).
+- Identifier review: all 54 MAT files under `sourcedata/` and the BrainVision header/marker files were inspected and contain no participant identifiers. The current-tree MAT audit inspected all 54 files, found zero identifying strings, and verified that every MAT header is coarsened to `day->01` (the observed headers are `Dec 01 2022 [day->01]`, `Feb 01 2022 [day->01]`, or `Mar 01 2022 [day->01]`).
 
 ## Licence and ethics status (2026-12-02)
 
@@ -83,3 +83,28 @@ Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian S
 ## At a glance
 
 - 1 participant(s); 1 BrainVision iEEG recording (2 channels: ECoG, TTL; 1000 Hz) and 53 behavioral tables (37 CyberGlove, 16 TekScan); task(s): handmotor (conversion is BIDS-converted; details in Conversion above).
+
+## Dataset counts and sampling
+
+- Subjects: `1` (`sub-01`); sessions: `0`.
+- BrainVision ECoG+TTL recording: `1` recording with `2` channels (`1` ECoG and `1` TTL).
+- Neuralreport `channel_counts`: `min=2`, `max=2`, `median=2.0`, `unique=[2]`.
+- Sampling rates: `sampling_frequencies_hz=[1000.0]`; the iEEG sidecar reports `SamplingFrequency=1000.0` Hz. Behavioral sidecars report `90` Hz for CyberGlove tables and `200` Hz for TekScan tables.
+
+## MAT privacy audit
+
+The current tree contains `54` MAT files under `sourcedata/`. The verified audit found `0` internal identifying strings across all 54 files. All 54 MAT text headers are coarsened to `day->01`; the observed coarsened dates are `Dec 01 2022 [day->01]`, `Feb 01 2022 [day->01]`, and `Mar 01 2022 [day->01]`.
+
+## Directory layout
+
+```text
+LICENSE                         CC-BY-4.0 license
+README.md                       dataset description and usage notes
+CHANGES                         release history
+dataset_description.json        BIDS dataset metadata
+participants.json/.tsv          participant metadata
+sourcedata/                     54 privacy-audited MAT files and source manifests
+sub-01/                         BIDS behavioral and iEEG data for the sole subject
+code/                           conversion scripts, receipts, and conversion report
+derivatives/neuralreport/       neuralreport QC derivative, including report.html annex pointer
+```

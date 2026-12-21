@@ -9,7 +9,7 @@ the highest 29-1,726 times the band 3-10 Hz away; at most 3.8 times in rows 1-7.
   `sub-01/ieeg/sub-01_task-handmotor_run-01_ieeg.eeg`, `.vhdr`, `.vmrk`, `_events.tsv` and `_channels.tsv`. The `.eeg` and
   `.vhdr` were fetched from the NEMAR S3 remote by annex key; for all 5 files the sha256 equals the SHA256E git-annex key or
   the bytes equal the git blob, at both commits.
-- Upstream: figshare 22056560 `ECoG_TTL.mat`; the converter (`code/c1014s7_conv_l61.py`) writes `chEEG` unscaled as float32 and the
+- Upstream: figshare 22056560 `ECoG_TTL.mat`; the converter (`code/ecog_ttl_conversion.py`) writes `chEEG` unscaled as float32 and the
   36 `TTLwindow` rows as `ttl_window` events (`sample` and `end_sample` = release index - 1).
 
 **Method**: MNE 1.13.2 `read_raw_brainvision`, channel `ECoG`, `get_data()` (header unit V, resolution 1; the ratios do not depend on

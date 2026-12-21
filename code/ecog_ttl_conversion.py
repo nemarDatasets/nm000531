@@ -2,11 +2,11 @@
 Release: ECoG_TTL.mat (MAT v5): chEEG (1 x N, one ECoG channel), TTL (1 x N), EEGtime (s, 0..N/1000), TTLwindow (36 x 2 sample indices),
 firstTTLSpikeDrop (sample index). Figshare description: 'ECoG and TTL voltage signals ... for the kinematic and kinetic intraoperative hand trials'
 (awake craniotomy, direct cortical stimulation keywords).
-Usage: python c1014s7_conv_l61.py <record dir> <bids root>"""
+Usage: python ecog_ttl_conversion.py <record dir> <bids root>"""
 import json, os, sys
 import numpy as np, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from c1014s7_common import add_electrodes_na, write_run, wtsv, wjson, mat_strings, flag_strings, finalize_common, src_copy, copy_code7, GEN
+from ecog_ttl_common import add_electrodes_na, write_run, wtsv, wjson, mat_strings, flag_strings, finalize_common, src_copy, copy_code7, GEN
 
 REC, OUT = sys.argv[1], sys.argv[2]
 p = os.path.join(REC, "files", "ECoG_TTL.mat")
@@ -25,7 +25,7 @@ r = write_run(D, stem, X, fs, ["ECoG", "TTL"], ["V", "V"], ["ECOG", "TRIG"], {
     "ElectricalStimulation": False, "RecordingType": "continuous"},
     ch_extra=[{"description": "release variable chEEG (voltage; written unscaled, unit V as released)"},
               {"description": "release variable TTL (voltage of the TTL sync line, unscaled)"}],
-    comment="c1014s7_conv_l61.py: ECoG_TTL.mat chEEG/TTL float64 -> float32, unscaled")
+    comment="ecog_ttl_conversion.py: ECoG_TTL.mat chEEG/TTL float64 -> float32, unscaled")
 rows = [[round(a / fs, 6), round((b - a) / fs, 6), "ttl_window", int(a), int(b)] for a, b in win]
 rows.append([round(first / fs, 6), 0.0, "first_ttl_spike_drop", first, "n/a"])
 rows.sort(key=lambda z: z[0])
@@ -47,7 +47,7 @@ finalize_common(OUT, name="ECoG+TTL: single-channel intraoperative ECoG with TTL
     howto="Cite Taquet, L.; Conway, B.; Boerger, T.; Young, S.; Schwartz, S.; Schmit, B.; Krucoff, M. (2023). ECoG+TTL. figshare. https://doi.org/10.6084/m9.figshare.22056560.v1",
     keywords=["electrocorticography", "awake craniotomy", "intraoperative", "hand movement", "TTL"],
     source=[{"URL": "https://doi.org/10.6084/m9.figshare.22056560.v1", "DOI": "10.6084/m9.figshare.22056560.v1", "Version": "v1 (md5 52c8d3fa5513c3412af2e14274bec64f)"}],
-    generated_by=GEN("c1014s7_conv_l61.py", "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events."),
+    generated_by=GEN("ecog_ttl_conversion.py", "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events."),
     readme=f"""# ECoG+TTL (figshare 22056560)
 
 One intraoperative recording (awake craniotomy, hand trials) released as `ECoG_TTL.mat`: one ECoG channel (`chEEG`) and the TTL sync line
@@ -57,7 +57,7 @@ calls them voltage signals; amplitudes are about ±3 mV). The 36 `TTLwindow` row
 Not in the release: electrode location, reference, filters, participant age/sex, line frequency (n/a). The figshare description refers to a
 readme with variable contents that is not among the released files. MAT header export date in sourcedata set to day 01. String scan flags: {len(flags)}.
 Licence CC BY 4.0 (figshare record).
-""", changes_note="BIDS conversion of figshare 22056560 for NEMAR (convert_20261014 slice 7).")
+""", changes_note="BIDS conversion of figshare 22056560 for NEMAR.")
 json.dump({"recording": r, "privacy_flags": flags, "n_events": len(rows)}, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
 print(json.dumps(r), flags)
 print("CONVERT_DONE")
