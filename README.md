@@ -1,4 +1,4 @@
-# ECoG+TTL (figshare 22056560)
+# ECoG+TTL (figshare:22056560)
 
 One intraoperative recording (awake craniotomy, hand trials) released as `ECoG_TTL.mat`: one ECoG channel (`chEEG`) and the TTL sync line
 (`TTL`), 5729 s at 1 kHz (`EEGtime`). Converted to one BrainVision run (float32, values as released, unit V as the release
