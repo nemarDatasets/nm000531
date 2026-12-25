@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL",
-  "description": "This dataset contains an intraoperative electrocorticography (ECoG) recording with a synchronized TTL line from a single awake craniotomy, in which hand tasks were performed with and without direct cortical stimulation. It is a BIDS conversion of the figshare release and includes one 1 kHz ECoG/TTL run with TTL window events. It also includes companion CyberGlove kinematic and TekScan kinetic behavioral tables for hand movement tasks such as index, HOC, MVC and pinch.",
-  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz over 5729 s during an awake craniotomy. Direct cortical stimulation was applied during some hand trials. Hand kinematics were recorded with a 23-joint CyberGlove III (about 90 Hz) and kinetics with a TekScan F-Socket force mat (about 200 Hz). The recordings were converted to a BrainVision float32 run with TTL windows as events, and the behavioral data to BIDS TSV tables.",
+  "description": "This dataset provides a BIDS conversion of one intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal, collected from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables from the same hand-motor task. The data support work on synchronizing kinetic and kinematic hand measurements with ECoG and cortical stimulation.",
+  "methods_description": "ECoG was recorded at 1,000 Hz for 5,729 seconds with a Nihon Kohden EEG-1200AA, together with a TTL synchronization channel. CyberGlove joint angles (23 joints, reported at 90 Hz) and Tekscan force data (reported at 200 Hz) were recorded during hand tasks including index, hand open/close, squeeze (MVC) and pinch movements, with and without direct cortical stimulation. The released ECoG and TTL vectors were converted to a BrainVision float32 run, and TTL windows are listed as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,13 +31,13 @@
       "term": "hand movement"
     },
     {
-      "term": "cortical stimulation"
-    },
-    {
       "term": "TTL synchronization"
     },
     {
       "term": "kinematics"
+    },
+    {
+      "term": "kinetics"
     }
   ],
   "related_identifiers": [
@@ -99,7 +99,7 @@
     "ieeg"
   ],
   "sizes": [
-    "266 MB (20 files)"
+    "43.71 MB (3 files)"
   ],
   "formats": [
     ".eeg",
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0a6d2bb010856dfca86be96ea4a822344ab35240bddd8c8b9d794bdb38fe1dac"
+  "source_hash": "97bac96d2c31fc16499aa868ee37394c685c6218096b044a9c88a4d224a0ac44"
 }
