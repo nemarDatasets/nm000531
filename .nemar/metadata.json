@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL",
-  "description": "Intraoperative electrocorticography (ECoG) recorded with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. The dataset also provides 37 CyberGlove kinematic tables and 16 TekScan kinetic tables for the same hand-motor task. It is a BIDS conversion of four Figshare releases and supports work on synchronizing hand kinematics and kinetics with cortical recordings.",
-  "methods_description": "ECoG and TTL were recorded with a Nihon Kohden EEG-1200AA and stored as a 2-channel BrainVision run of 5,729 seconds at 1000 Hz. Hand kinematics came from a CyberGlove (23 joint angles, about 90 Hz). Hand kinetics came from a TekScan force sensor (about 200 Hz). Movements included index, hand open/close, squeeze and pinch, with and without cortical stimulation.",
+  "description": "This dataset provides a BIDS conversion of one intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal. The recording comes from a single participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 Tekscan force tables from the same task, converted from four Figshare releases.",
+  "methods_description": "ECoG and TTL were recorded at 1000 Hz with a Nihon Kohden EEG-1200AA and stored as a single BrainVision float32 run of 5,729 seconds. CyberGlove joint angles (23 joints, about 90 Hz) and Tekscan force data (about 200 Hz) were recorded during hand movements including index, hand open/close, squeeze and pinch, with and without direct cortical stimulation. TTL windows are given as events. The glove and force tables are not aligned to the ECoG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,7 +19,12 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "ECoG"
     },
     {
       "term": "awake craniotomy"
@@ -35,9 +40,6 @@
     },
     {
       "term": "kinematics"
-    },
-    {
-      "term": "kinetics"
     }
   ],
   "related_identifiers": [
@@ -59,7 +61,7 @@
     {
       "identifier": "10.1371/journal.pone.0283460",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.6084/m9.figshare.22009292",
@@ -112,5 +114,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5a17e288d88260f261d691acead00ad846b0a3a91153c0057253a2ba48080efd"
+  "source_hash": "971fe91674dc0831e7537ad2e540f3ec63bbd99509c07f05eb59e39d3b13dee9"
 }
