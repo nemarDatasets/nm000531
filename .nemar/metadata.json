@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL",
-  "description": "This dataset provides a BIDS conversion of one intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal, collected from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables from the same hand-motor task. The data support work on synchronizing kinetic and kinematic hand measurements with ECoG and cortical stimulation.",
-  "methods_description": "ECoG was recorded at 1,000 Hz for 5,729 seconds with a Nihon Kohden EEG-1200AA, together with a TTL synchronization channel. CyberGlove joint angles (23 joints, reported at 90 Hz) and Tekscan force data (reported at 200 Hz) were recorded during hand tasks including index, hand open/close, squeeze (MVC) and pinch movements, with and without direct cortical stimulation. The released ECoG and TTL vectors were converted to a BrainVision float32 run, and TTL windows are listed as events.",
+  "description": "Intraoperative electrocorticography (ECoG) recorded with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. The dataset also provides 37 CyberGlove kinematic tables and 16 TekScan kinetic tables for the same hand-motor task. It is a BIDS conversion of four Figshare releases and supports work on synchronizing hand kinematics and kinetics with cortical recordings.",
+  "methods_description": "ECoG and TTL were recorded with a Nihon Kohden EEG-1200AA and stored as a 2-channel BrainVision run of 5,729 seconds at 1000 Hz. Hand kinematics came from a CyberGlove (23 joint angles, about 90 Hz). Hand kinetics came from a TekScan force sensor (about 200 Hz). Movements included index, hand open/close, squeeze and pinch, with and without cortical stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "97bac96d2c31fc16499aa868ee37394c685c6218096b044a9c88a4d224a0ac44"
+  "source_hash": "5a17e288d88260f261d691acead00ad846b0a3a91153c0057253a2ba48080efd"
 }
