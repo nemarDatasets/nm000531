@@ -1,3 +1,6 @@
+1.0.12	2026-12-25
+  - Document the file layout, per-run channel count and sampling rates. Clarify references to earlier source directories.
+
 1.0.11	2026-12-25
   - Restore the source title ECoG+TTL, quote the study approval, and document the converted files after removal of native copies. Replace obsolete behavioral file paths with versioned source links, define participant_id and clarify report settings.
 
@@ -6,7 +9,7 @@
   - Aligned Name, README.md H1, and .nemar/metadata.json title to 'ECoG+TTL (figshare:22056560)' for upstream title confirmation.
 
 1.0.9	2026-12-21
-  - Gate v3.1 curation: sanitized internal path, lane, and worker references in code/, receipts, .vhdr comment, and CHANGES without deleting files; renamed README to README.md with verified 54-MAT privacy audit and Directory layout; wrote official CC-BY-4.0 LICENSE; bumped Version to 1.0.9.
+  - Metadata curation: sanitized internal path, lane, and worker references in code/, receipts, .vhdr comment, and CHANGES without deleting files; renamed README to README.md with verified 54-MAT privacy audit and Directory layout; wrote official CC-BY-4.0 LICENSE; bumped Version to 1.0.9.
 
   - Added the official CC-BY-4.0 LICENSE and synchronized .nemar metadata with dataset_description.json.
 
@@ -30,15 +33,14 @@
   - Removed trailing citation slug from dataset_description.json Name (now 'ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials'); DOI and citation fields preserved unchanged.
 
 1.0.4	Nov 2026
-  - Added the public TekScan kinetic item (figshare 22056563, CC BY 4.0): 16 release MAT files under
-    sourcedata/figshare-22056563 (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release
-    frame, frameST and sumF; and the deposit ReadMe (figshare 22056572) under sourcedata/figshare-22056572.
+  - Added the public TekScan kinetic item (figshare 22056563, CC BY 4.0): 16 release MAT files in the earlier source tree (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release
+    frame, frameST and sumF; and the deposit ReadMe (figshare 22056572) in that earlier tree.
   - README corrected: 1.0.3 said the TekScan data and the readme were not public, and that the release gives no mapping
     between glove files and TTL windows (the ReadMe states one by task name and timestamp). Code: code/tekscan_beh.py.
 
 1.0.3	2026-10-30
-  - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement (fixall-A). Data files unchanged.
-  - Hand kinematics added from figshare 22009292 (CC BY 4.0): 37 release MAT files under sourcedata/figshare-22009292 (MAT
+  - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement. Data files unchanged.
+  - Hand kinematics added from figshare 22009292 (CC BY 4.0): 37 release MAT files in the earlier source tree (MAT
     header date day -> 01) and 37 sub-01/beh *_beh.tsv files with the release joint angles (degrees); README section;
     code/cyberglove_beh.py. Not time-locked to the ECoG run (the glove has no TTL input).
 

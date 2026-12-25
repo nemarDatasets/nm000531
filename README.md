@@ -13,9 +13,17 @@ The four Figshare releases are version 1 and licensed under CC BY 4.0 (CC-BY-4.0
 
 Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian Schmit and Max Krucoff released the three data records. Leon Taquet authored the accompanying ReadMe. The native MATLAB files, source manifests and original ReadMe are omitted from the current tree. Consult the linked records for the originals.
 
+## Directory layout
+
+- `sub-01/ieeg/` contains one BrainVision run with 2 channels (ECoG and TTL) at 1000 Hz, channel metadata and events.
+- `sub-01/beh/` contains 53 behavioral TSV files with JSON sidecars.
+- `code/` contains original conversion scripts, review notes and the conversion report.
+- `derivatives/neuralreport/` contains the quality report and summary.
+- `participants.tsv` and `participants.json` describe the participant fields.
+
 ## Conversion and timing
 
-The BrainVision run contains 5,729 seconds at 1,000 Hz. The authors used a Nihon Kohden EEG-1200AA. The source does not specify the ECoG reference. `code/ecog_ttl_conversion.py` writes the released chEEG and TTL vectors as unscaled float32 values. The events table gives 36 `ttl_window` intervals and one `first_ttl_spike_drop`. Each sample index is the MATLAB index minus one. Onset in seconds is the zero-based sample divided by 1,000. The paper describes direct cortical stimulation during some trials without assigning stimulation parameters to individual TTL intervals.
+The BrainVision run contains 5,729 seconds at 1000 Hz. The authors used a Nihon Kohden EEG-1200AA. The source does not specify the ECoG reference. `code/ecog_ttl_conversion.py` writes the released chEEG and TTL vectors as unscaled float32 values. The events table gives 36 `ttl_window` intervals and one `first_ttl_spike_drop`. Each sample index is the MATLAB index minus one. Onset in seconds is the zero-based sample divided by 1,000. The paper describes direct cortical stimulation during some trials without assigning stimulation parameters to individual TTL intervals.
 
 `code/cyberglove_beh.py` converts 23 joint angles in degrees per window. The scripts in `code/` document the original conversion, including native copying and the original glove clock field. Running them alone does not reproduce the subsequent privacy edits. The distributed tables use elapsed seconds within a window and since the earliest glove sample. They omit acquisition clock time. The authors report 90 Hz for the glove. Raw sensor counts, radians and filtered copies remain upstream.
 
