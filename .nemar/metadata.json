@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL (figshare:22056560)",
-  "description": "This dataset contains a single intraoperative electrocorticography (ECoG) recording from an awake craniotomy, with a TTL synchronization line, acquired at 1 kHz over about 5729 s during hand motor tasks. It is accompanied by CyberGlove kinematic tables (37 task windows) and TekScan force-mat kinetic tables (16 task windows), some recorded during direct cortical stimulation at varied frequencies. The data support synchronization of hand kinetics and kinematics with ECoG and cortical stimulation.",
-  "methods_description": "ECoG and a TTL sync line were recorded at 1 kHz during an awake craniotomy and converted to a BrainVision float32 run, with TTL windows as events. Hand kinematics were recorded with a CyberGlove III (23 joint angles), and hand kinetics with a TekScan F-Socket force mat during MVC squeeze and pinch tasks. Direct cortical stimulation was applied during some trials at 10, 30, 60 and 100 Hz.",
+  "description": "This dataset contains an intraoperative electrocorticography (ECoG) recording with a synchronized TTL line from a single awake craniotomy, in which hand tasks were performed with and without direct cortical stimulation. It is a BIDS conversion of the figshare release and includes one 1 kHz ECoG/TTL run with TTL window events. It also includes companion CyberGlove kinematic and TekScan kinetic behavioral tables for hand movement tasks such as index, HOC, MVC and pinch.",
+  "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz over 5729 s during an awake craniotomy. Direct cortical stimulation was applied during some hand trials. Hand kinematics were recorded with a 23-joint CyberGlove III (about 90 Hz) and kinetics with a TekScan F-Socket force mat (about 200 Hz). The recordings were converted to a BrainVision float32 run with TTL windows as events, and the behavioral data to BIDS TSV tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -105,14 +105,12 @@
     ".eeg",
     ".html",
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".tsv",
-    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e01e545736e29108104d58efec64b92bca99511383bed23cb9f87014334f58fc"
+  "source_hash": "0a6d2bb010856dfca86be96ea4a822344ab35240bddd8c8b9d794bdb38fe1dac"
 }
