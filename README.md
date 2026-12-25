@@ -1,5 +1,7 @@
 # ECoG+TTL (figshare:22056560)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 One intraoperative recording (awake craniotomy, hand trials) released as `ECoG_TTL.mat`: one ECoG channel (`chEEG`) and the TTL sync line
 (`TTL`), 5729 s at 1 kHz (`EEGtime`). Converted to one BrainVision run (float32, values as released, unit V as the release
 calls them voltage signals; amplitudes are about ±3 mV). The 36 `TTLwindow` rows (start/end samples) and `firstTTLSpikeDrop` are events; the release indices are MATLAB
