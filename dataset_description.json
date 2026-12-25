@@ -17,7 +17,8 @@
     "https://doi.org/10.6084/m9.figshare.22056560.v1",
     "https://doi.org/10.6084/m9.figshare.22009292.v1",
     "https://doi.org/10.6084/m9.figshare.22056563.v1",
-    "https://doi.org/10.6084/m9.figshare.22056572.v1"
+    "https://doi.org/10.6084/m9.figshare.22056572.v1",
+    "https://doi.org/10.1371/journal.pone.0283460"
   ],
   "Keywords": [
     "electrocorticography",
@@ -54,7 +55,7 @@
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.12",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "The protocol was developed as part of a study approved by the Medical College of Wisconsin and Froedtert Hospitals IRB with the identifier PRO00040251. Written consent was received by participants."
   ]

@@ -1,3 +1,6 @@
+1.0.13	2026-12-25
+  - Cite the methods paper and document the recording checksum comparison, corrected event indices and scope of the historical MATLAB screening limitation.
+
 1.0.12	2026-12-25
   - Document the file layout, per-run channel count and sampling rates. Clarify references to earlier source directories.
 

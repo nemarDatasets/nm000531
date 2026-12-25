@@ -23,7 +23,7 @@ Leon Taquet, Brian Conway, Tim Boerger, Sarah Young, Stephanie Schwartz, Brian S
 
 ## Conversion and timing
 
-The BrainVision run contains 5,729 seconds at 1000 Hz. The authors used a Nihon Kohden EEG-1200AA. The source does not specify the ECoG reference. `code/ecog_ttl_conversion.py` writes the released chEEG and TTL vectors as unscaled float32 values. The events table gives 36 `ttl_window` intervals and one `first_ttl_spike_drop`. Each sample index is the MATLAB index minus one. Onset in seconds is the zero-based sample divided by 1,000. The paper describes direct cortical stimulation during some trials without assigning stimulation parameters to individual TTL intervals.
+The BrainVision run contains 5,729,000 samples per channel over 5,729 seconds at 1000 Hz. Interleaving the two source vectors as little-endian float32 reproduces the recording’s SHA-256 checksum. The authors used a Nihon Kohden EEG-1200AA. The source does not specify the ECoG reference. `code/ecog_ttl_conversion.py` writes the released chEEG and TTL vectors as unscaled float32 values. The events table gives 36 `ttl_window` intervals and one `first_ttl_spike_drop`. The original conversion script used MATLAB indices. The distributed event table applies the correction in version 1.0.1. Each sample index is the MATLAB index minus one. Onset in seconds is the zero-based sample divided by 1,000. The paper describes direct cortical stimulation during some trials without assigning stimulation parameters to individual TTL intervals.
 
 `code/cyberglove_beh.py` converts 23 joint angles in degrees per window. The scripts in `code/` document the original conversion, including native copying and the original glove clock field. Running them alone does not reproduce the subsequent privacy edits. The distributed tables use elapsed seconds within a window and since the earliest glove sample. They omit acquisition clock time. The authors report 90 Hz for the glove. Raw sensor counts, radians and filtered copies remain upstream.
 
@@ -33,7 +33,7 @@ Acquisition labels combine the source movement (index, hoc for hand open/close, 
 
 ## Privacy and quality control
 
-The original string flag came from the MATLAB file creation timestamp in the ECoG header. The earlier copy coarsened the creation day to 01. The native objects remain in Git history. The conversion report in `code/conversion_report.json` records the resolution without the timestamp. The BrainVision marker file contains no acquisition date. The quality report is in `derivatives/neuralreport/report.html`.
+The original string flag came from the MATLAB file creation timestamp in the ECoG header. The earlier copy coarsened the creation day to 01. The current tree contains zero MATLAB files. Earlier commits reference 54 MATLAB files (1 ECoG, 37 glove and 16 force files), including glove objects with a MATLAB data type the identifier screen cannot fully inspect. The conversion report in `code/conversion_report.json` records the resolution without the timestamp. The BrainVision marker file contains no acquisition date. The quality report is in `derivatives/neuralreport/report.html`.
 
 ## Ethics
 
