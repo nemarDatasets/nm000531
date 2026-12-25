@@ -10,5 +10,5 @@
   "privacy_flags": [],
   "n_events": 37,
   "privacy_flags_resolved": 1,
-  "privacy_flags_note": "The single original string-scan flag was the MATLAB 5.0 file-creation header timestamp of ECoG_TTL.mat; the creation-date day was coarsened to 01 in sourcedata/figshare-22056560/ and no participant identifier was present."
+  "privacy_flags_note": "The original string flag was a MATLAB file creation timestamp in the ECoG source header. The earlier copy coarsened the day to 01. The current tree omits the native files."
 }

@@ -1,7 +1,6 @@
 {
   "TaskName": "handmotor",
-  "Description": "TekScan F-Socket summed force of one kinetic hand-task window, from the release file nMVC2_A03_M.mat (figshare 22056563, variables frame, frameST and sumF; copied unchanged). The per-sensor maps (data, data_f) and the authors' derived variables are in the MAT file.",
-  "ReleaseFile": "sourcedata/figshare-22056563/nMVC2_A03_M.mat",
+  "Description": "TekScan F-Socket summed force of one kinetic hand-task window, from the Figshare release (figshare 22056563, variables frame, frameST and sumF; copied unchanged). The per-sensor maps (data, data_f) and the authors' derived variables remain in the upstream MAT file.",
   "Stimulation": "none",
   "Movement": "MVC (release file-name token)",
   "Repetition": 2,
@@ -16,5 +15,6 @@
   "sum_force": {
     "Description": "release variable sumF; deposit ReadMe: 'force summed across mat across task time'. The release states no unit.",
     "Units": "n/a"
-  }
+  },
+  "Source": "https://doi.org/10.6084/m9.figshare.22056563.v1"
 }

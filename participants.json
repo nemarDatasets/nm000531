@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Participant label used in this BIDS dataset."
+  },
   "age": {
     "Description": "not in the release"
   },

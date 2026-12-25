@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ECoG+TTL (figshare:22056560)",
+  "title": "ECoG+TTL",
   "description": "This dataset contains an intraoperative electrocorticography (ECoG) recording with a synchronized TTL line from a single awake craniotomy, in which hand tasks were performed with and without direct cortical stimulation. It is a BIDS conversion of the figshare release and includes one 1 kHz ECoG/TTL run with TTL window events. It also includes companion CyberGlove kinematic and TekScan kinetic behavioral tables for hand movement tasks such as index, HOC, MVC and pinch.",
   "methods_description": "One ECoG channel and a TTL sync line were recorded at 1 kHz over 5729 s during an awake craniotomy. Direct cortical stimulation was applied during some hand trials. Hand kinematics were recorded with a 23-joint CyberGlove III (about 90 Hz) and kinetics with a TekScan F-Socket force mat (about 200 Hz). The recordings were converted to a BrainVision float32 run with TTL windows as events, and the behavioral data to BIDS TSV tables.",
   "license": "CC-BY-4.0",

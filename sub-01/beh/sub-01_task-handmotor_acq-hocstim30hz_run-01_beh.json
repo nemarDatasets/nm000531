@@ -1,7 +1,6 @@
 {
   "TaskName": "handmotor",
-  "Description": "CyberGlove III joint angles of one hand-task window, from the release file AWAKE001_43_29_30HOC1.mat (figshare 22009292, variable angles_deg, unfiltered, degrees; copied unchanged). Not time-locked to the ieeg run: the glove has no TTL input (Taquet et al. 2023).",
-  "ReleaseFile": "sourcedata/figshare-22009292/AWAKE001_43_29_30HOC1.mat",
+  "Description": "CyberGlove III joint angles of one hand-task window, from the Figshare release (figshare 22009292, variable angles_deg, unfiltered, degrees; copied unchanged). Not time-locked to the ieeg run: the glove has no TTL input (Taquet et al. 2023).",
   "Stimulation": "30 Hz (release file-name token)",
   "Movement": "HOC (release file-name token)",
   "Repetition": 1,
@@ -106,5 +105,6 @@
   "angle23": {
     "Description": "CyberGlove III joint angle column 23 of the release angles_deg (the release names no joints)",
     "Units": "deg"
-  }
+  },
+  "Source": "https://doi.org/10.6084/m9.figshare.22009292.v1"
 }
