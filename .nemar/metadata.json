@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ECoG+TTL",
-  "description": "This dataset contains one intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal from a single participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables from the same hand-motor task. It is a BIDS conversion of four figshare releases and supports work on synchronizing kinetic and kinematic hand measurements with ECoG and cortical stimulation.",
-  "methods_description": "ECoG was recorded intraoperatively with a Nihon Kohden EEG-1200AA at 1000 Hz, with a TTL synchronization channel (5,729 s). Hand kinematics were recorded with a CyberGlove (23 joint angles, about 90 Hz) and hand kinetics with a Tekscan force sensor (about 200 Hz). Tasks included index, hand open/close, squeeze and pinch movements, with and without cortical stimulation.",
+  "title": "ECoG+TTL: human ECoG recordings with hand motor kinematic and kinetic data",
+  "description": "Intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. The dataset also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables, all under the task label handmotor. It is a BIDS conversion of figshare releases supporting synchronization of hand kinetics and kinematics with ECoG and cortical stimulation.",
+  "methods_description": "ECoG was recorded with a Nihon Kohden EEG-1200AA at 1000 Hz (ECoG and TTL channels) during awake craniotomy. Hand kinematics (23 joint angles) were recorded with a CyberGlove at about 90 Hz, and hand force with a Tekscan FSocket sensor at about 200 Hz. Movements included index, hand open/close, squeeze (mvc) and pinch, with or without direct cortical stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,22 +22,22 @@
       "term": "electrocorticography"
     },
     {
-      "term": "ECoG"
-    },
-    {
       "term": "awake craniotomy"
     },
     {
-      "term": "intraoperative"
+      "term": "intraoperative recording"
     },
     {
       "term": "hand movement"
     },
     {
-      "term": "TTL synchronization"
+      "term": "kinematics"
     },
     {
-      "term": "kinematics"
+      "term": "kinetics"
+    },
+    {
+      "term": "TTL synchronization"
     }
   ],
   "related_identifiers": [
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "699c75a781c834ac20a296fa4c751e16ea20b71319a9121bb3d72e2a7d1bafc3"
+  "source_hash": "ec25aededaed3c0066b6f904f809d6705510d6da19a0b180583d307c1522b7b8"
 }
