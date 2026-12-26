@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ECoG+TTL",
+  "title": "ECoG+TTL (Taquet et al., 2023)",
   "description": "This dataset provides a BIDS conversion of one intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal. The recording comes from a single participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 Tekscan force tables from the same task, converted from four Figshare releases.",
   "methods_description": "ECoG and TTL were recorded at 1000 Hz with a Nihon Kohden EEG-1200AA and stored as a single BrainVision float32 run of 5,729 seconds. CyberGlove joint angles (23 joints, about 90 Hz) and Tekscan force data (about 200 Hz) were recorded during hand movements including index, hand open/close, squeeze and pinch, with and without direct cortical stimulation. TTL windows are given as events. The glove and force tables are not aligned to the ECoG.",
   "license": "CC-BY-4.0",

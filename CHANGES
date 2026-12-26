@@ -1,3 +1,6 @@
+1.0.14	2026-12-26
+  - Name and README title extended with the first author and year of the methods paper (Taquet et al., 2023) to meet the title-length rule; Version bumped to 1.0.14.
+
 1.0.13	2026-12-25
   - Cite the methods paper and document the recording checksum comparison, corrected event indices and scope of the historical MATLAB screening limitation.
 
