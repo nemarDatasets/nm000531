@@ -1,5 +1,5 @@
 {
-  "Name": "ECoG+TTL (Taquet et al., 2023)",
+  "Name": "ECoG+TTL",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -55,7 +55,7 @@
       "Description": "Release chEEG and TTL vectors written as one BrainVision float32 run (1 kHz); TTLwindow rows as events. Code in code/."
     }
   ],
-  "Version": "1.0.14",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "The protocol was developed as part of a study approved by the Medical College of Wisconsin and Froedtert Hospitals IRB with the identifier PRO00040251. Written consent was received by participants."
   ]

@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "ECoG+TTL (Taquet et al., 2023)",
+  "title": "ECoG+TTL",
   "description": "This dataset provides a single intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal, collected from one participant performing hand tasks during an awake craniotomy. It is accompanied by 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables covering hand movements such as index, hand open/close, squeeze and pinch, with and without cortical stimulation. The data are a BIDS conversion of the original figshare releases and support work on synchronizing kinetic and kinematic hand measures with ECoG.",
   "methods_description": "ECoG was recorded intraoperatively with a Nihon Kohden EEG-1200AA at 1000 Hz, with a TTL channel for synchronization. Hand kinematics (23 joint angles) were recorded with a CyberGlove at about 90 Hz, and hand force with a Tekscan sensor at about 200 Hz. Some trials included direct cortical stimulation. The ECoG and TTL vectors were stored as a BrainVision float32 run.",
   "license": "CC-BY-4.0",

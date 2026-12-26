@@ -1,3 +1,7 @@
+1.0.15	2026-12-26
+  - Restored the author-provided title ECoG+TTL in Name and the README heading, as the publication review asked.
+  - README: described what the 54 MATLAB files in earlier commits contain, including the glove data_time object. Data files unchanged.
+
 1.0.14	2026-12-26
   - Name and README title extended with the first author and year of the methods paper (Taquet et al., 2023) to meet the title-length rule; Version bumped to 1.0.14.
 

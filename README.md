@@ -1,4 +1,4 @@
-# ECoG+TTL (Taquet et al., 2023)
+# ECoG+TTL
 
 This raw BIDS conversion contains one intraoperative ECoG recording with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 TekScan kinetic tables. The task label `handmotor` covers all three measurements.
 
@@ -33,7 +33,7 @@ Acquisition labels combine the source movement (index, hoc for hand open/close, 
 
 ## Privacy and quality control
 
-The original string flag came from the MATLAB file creation timestamp in the ECoG header. The earlier copy coarsened the creation day to 01. The current tree contains zero MATLAB files. Earlier commits reference 54 MATLAB files (1 ECoG, 37 glove and 16 force files), including glove objects with a MATLAB data type the identifier screen cannot fully inspect. The conversion report in `code/conversion_report.json` records the resolution without the timestamp. The BrainVision marker file contains no acquisition date. The quality report is in `derivatives/neuralreport/report.html`.
+The original string flag came from the MATLAB file creation timestamp in the ECoG header. The earlier copy coarsened the creation day to 01. The current tree contains zero MATLAB files. Earlier commits reference 54 MATLAB files (1 ECoG, 37 glove and 16 force files), including glove objects with a MATLAB data type the identifier screen cannot fully inspect. All 54 files were therefore decoded separately. In the 37 glove files that object is `data_time`, a string array with one clock time of day per sample (26,508 in total) and no date. The other variables in the 54 files are numeric. No name, contact detail, calendar date or file path was found inside them, and the file headers give only month and year. Earlier commits of the glove tables also contain these clock times, which the current tables replace with elapsed seconds. The conversion report in `code/conversion_report.json` records the resolution without the timestamp. The BrainVision marker file contains no acquisition date. The quality report is in `derivatives/neuralreport/report.html`.
 
 ## Ethics
 
