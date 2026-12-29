@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL: human ECoG recordings with hand motor kinematic and kinetic data",
-  "description": "This dataset provides a BIDS conversion of an intraoperative electrocorticography (ECoG) recording with a TTL synchronization channel, collected from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables (joint angles) and 16 TekScan kinetic (force) tables. The data support study of synchronizing hand kinematics and kinetics with cortical recordings and stimulation.",
-  "methods_description": "ECoG and TTL were recorded at 1000 Hz on a Nihon Kohden EEG-1200AA during awake craniotomy and stored as one BrainVision float32 run. Hand kinematics were recorded with a CyberGlove (about 90 Hz, 23 joint angles) and hand force with a TekScan FSocket sensor (about 200 Hz). Tasks included index, hand open/close, squeeze (MVC) and pinch movements, with and without cortical stimulation.",
+  "description": "Intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal from one participant performing hand motor tasks during an awake craniotomy. The dataset also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables under a single handmotor task. It is a BIDS conversion of four figshare releases, intended for studying cortical activity alongside hand kinematics and force.",
+  "methods_description": "ECoG and TTL signals were recorded at 1000 Hz with a Nihon Kohden EEG-1200AA and stored as one BrainVision float32 run. CyberGlove joint angles (23 joints, about 90 Hz) and Tekscan force frames (about 200 Hz) were recorded during hand tasks and converted to behavioral TSV files. TTL windows are given as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "awake craniotomy"
     },
     {
-      "term": "hand movement"
+      "term": "hand motor"
     },
     {
       "term": "kinematics"
@@ -99,7 +99,7 @@
     "ieeg"
   ],
   "sizes": [
-    "43.71 MB (3 files)"
+    "43.71 MB (2 files)"
   ],
   "formats": [
     ".eeg",
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "09a935c4bb810a19ae5f93eb05777472e399f37e7d51f46b2ae03739eef83875"
+  "source_hash": "38d4e50e46f677395069cedb74027b7587e67490c87a4df75e7e8d2c27babae6"
 }
