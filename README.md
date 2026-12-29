@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000531-blue)](https://doi.org/10.82901/nemar.nm000531)
+
 # ECoG+TTL: human ECoG recordings with hand motor kinematic and kinetic data
 
 This raw BIDS conversion contains one intraoperative ECoG recording with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables and 16 TekScan kinetic tables. The task label `handmotor` covers all three measurements.
