@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ECoG+TTL: human ECoG recordings with hand motor kinematic and kinetic data",
-  "description": "Intraoperative electrocorticography (ECoG) recording with a TTL synchronization signal from one participant performing hand tasks during an awake craniotomy. The dataset also includes 37 CyberGlove kinematic tables and 16 Tekscan kinetic tables, all under the task label handmotor. It is a BIDS conversion of figshare releases supporting synchronization of hand kinetics and kinematics with ECoG and cortical stimulation.",
-  "methods_description": "ECoG was recorded with a Nihon Kohden EEG-1200AA at 1000 Hz (ECoG and TTL channels) during awake craniotomy. Hand kinematics (23 joint angles) were recorded with a CyberGlove at about 90 Hz, and hand force with a Tekscan FSocket sensor at about 200 Hz. Movements included index, hand open/close, squeeze (mvc) and pinch, with or without direct cortical stimulation.",
+  "description": "This dataset provides a BIDS conversion of an intraoperative electrocorticography (ECoG) recording with a TTL synchronization channel, collected from one participant performing hand tasks during an awake craniotomy. It also includes 37 CyberGlove kinematic tables (joint angles) and 16 TekScan kinetic (force) tables. The data support study of synchronizing hand kinematics and kinetics with cortical recordings and stimulation.",
+  "methods_description": "ECoG and TTL were recorded at 1000 Hz on a Nihon Kohden EEG-1200AA during awake craniotomy and stored as one BrainVision float32 run. Hand kinematics were recorded with a CyberGlove (about 90 Hz, 23 joint angles) and hand force with a TekScan FSocket sensor (about 200 Hz). Tasks included index, hand open/close, squeeze (MVC) and pinch movements, with and without cortical stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "electrocorticography"
     },
     {
-      "term": "awake craniotomy"
+      "term": "ECoG"
     },
     {
-      "term": "intraoperative recording"
+      "term": "awake craniotomy"
     },
     {
       "term": "hand movement"
@@ -112,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ec25aededaed3c0066b6f904f809d6705510d6da19a0b180583d307c1522b7b8"
+  "source_hash": "09a935c4bb810a19ae5f93eb05777472e399f37e7d51f46b2ae03739eef83875"
 }
