@@ -58,5 +58,6 @@
   "Version": "1.0.15",
   "EthicsApprovals": [
     "The protocol was developed as part of a study approved by the Medical College of Wisconsin and Froedtert Hospitals IRB with the identifier PRO00040251. Written consent was received by participants."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000531"
 }
