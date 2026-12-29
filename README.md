@@ -33,6 +33,8 @@ Acquisition labels combine the source movement (index, hoc for hand open/close, 
 
 ## Privacy and quality control
 
+The ECoG channel is at its lowest or highest value in 14.1% of the samples (11.1% at the minimum, 3.0% at the maximum), so the signal is probably clipped there. Of the 5,729 seconds, 257 are at these limits throughout, and the longest stretch lasts 8.8 seconds. Almost all of this lies in the first half of the recording, with up to 45% of the samples between about 1,146 and 1,719 seconds. Exclude these stretches before analysis. The channel is still marked `good`, because less than half of the recording is affected.
+
 The original string flag came from the MATLAB file creation timestamp in the ECoG header. The earlier copy coarsened the creation day to 01. The current tree contains zero MATLAB files. Earlier commits reference 54 MATLAB files (1 ECoG, 37 glove and 16 force files), including glove objects with a MATLAB data type the identifier screen cannot fully inspect. All 54 files were therefore decoded separately. In the 37 glove files that object is `data_time`, a string array with one clock time of day per sample (26,508 in total) and no date. The other variables in the 54 files are numeric. No name, contact detail, calendar date or file path was found inside them, and the file headers give only month and year. Earlier commits of the glove tables also contain these clock times, which the current tables replace with elapsed seconds. The conversion report in `code/conversion_report.json` records the resolution without the timestamp. The BrainVision marker file contains no acquisition date. The quality report is in `derivatives/neuralreport/report.html`.
 
 ## Ethics

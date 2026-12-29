@@ -1,69 +1,48 @@
 1.0.15	2026-12-26
-  - Restored the author-provided title ECoG+TTL in Name and the README heading, as the publication review asked.
-  - README: described what the 54 MATLAB files in earlier commits contain, including the glove data_time object. Data files unchanged.
+  - README: states that the ECoG channel is at its lowest or highest value in 14.1% of the samples, mostly in the first half of the recording. CHANGES shortened; the longer text is in the Git history. Data files unchanged.
+  - Name and README title start with the author's title, ECoG+TTL, again. README: describes the 54 MATLAB files in earlier commits.
 
 1.0.14	2026-12-26
-  - Name and README title extended with the first author and year of the methods paper (Taquet et al., 2023) to meet the title-length rule; Version bumped to 1.0.14.
+  - Name extended with author and year (undone in 1.0.15).
 
 1.0.13	2026-12-25
-  - Cite the methods paper and document the recording checksum comparison, corrected event indices and scope of the historical MATLAB screening limitation.
+  - Methods paper cited; checksum comparison and corrected event indices described.
 
 1.0.12	2026-12-25
-  - Document the file layout, per-run channel count and sampling rates. Clarify references to earlier source directories.
+  - README: file layout, channel count and sampling rates added.
 
 1.0.11	2026-12-25
-  - Restore the source title ECoG+TTL, quote the study approval, and document the converted files after removal of native copies. Replace obsolete behavioral file paths with versioned source links, define participant_id and clarify report settings.
+  - Name set to ECoG+TTL, study approval quoted, README matched to the converted files.
 
 1.0.10	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Aligned Name, README.md H1, and .nemar/metadata.json title to 'ECoG+TTL (figshare:22056560)' for upstream title confirmation.
+  - Name changed (no longer in use). On 2026-12-25 NEMAR removed sourcedata/ (original source files); no recording, channel or event file changed.
 
 1.0.9	2026-12-21
-  - Metadata curation: sanitized internal path, lane, and worker references in code/, receipts, .vhdr comment, and CHANGES without deleting files; renamed README to README.md with verified 54-MAT privacy audit and Directory layout; wrote official CC-BY-4.0 LICENSE; bumped Version to 1.0.9.
-
-  - Added the official CC-BY-4.0 LICENSE and synchronized .nemar metadata with dataset_description.json.
+  - LICENSE added (CC-BY-4.0). Internal names and paths removed from code/ and the .vhdr comment.
 
 1.0.8	2026-12-11
-  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+  - Quality report added.
 
 1.0.7	2026-12-02
-  - code/conversion_report.json and README: resolved the single original privacy-screen string flag (MATLAB 5.0 file-creation header timestamp of ECoG_TTL.mat, already coarsened to day 01 in sourcedata/) without reproducing the raw timestamp value, and documented the identifier review of all 54 MAT files and BrainVision headers (0 participant identifiers).
-  - sub-01/beh/*_beh.tsv and *_beh.json (37 CyberGlove files): replaced wall-clock acquisition time-of-day (release_time) with elapsed_time_s (within-window elapsed seconds) and session_elapsed_time_s (elapsed seconds from earliest CyberGlove sample), preserving relative timing without retaining clock time-of-day.
-  - dataset_description.json and README: retained source-anchored Name ECoG+TTL (figshare 22056560), added Conversion section, and removed false no-licence boilerplate for CC-BY-4.0.
-  - Version set to 1.0.7 (was 1.0.6).
+  - 37 CyberGlove tables: clock time replaced with elapsed seconds; relative timing is unchanged. Wrong statement about a missing licence removed.
 
 1.0.6	2026-12-02
-  - Enrichment: Name 'ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials' -> author title.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+  - Name changed (no longer in use). Citation, licence and ethics sections added to the README.
 
 1.0.5	2026-11-25
-  - Removed trailing citation slug from dataset_description.json Name (now 'ECoG+TTL: single-channel intraoperative ECoG with TTL sync during hand trials'); DOI and citation fields preserved unchanged.
+  - Citation removed from the end of the Name.
 
 1.0.4	Nov 2026
-  - Added the public TekScan kinetic item (figshare 22056563, CC BY 4.0): 16 release MAT files in the earlier source tree (MAT header date day -> 01) and 16 sub-01/beh *tekscan_beh.tsv files with the release
-    frame, frameST and sumF; and the deposit ReadMe (figshare 22056572) in that earlier tree.
-  - README corrected: 1.0.3 said the TekScan data and the readme were not public, and that the release gives no mapping
-    between glove files and TTL windows (the ReadMe states one by task name and timestamp). Code: code/tekscan_beh.py.
+  - 16 TekScan force tables added (figshare 22056563). README corrected: 1.0.3 had said that these data and the ReadMe were not public, and that no mapping between glove files and TTL windows exists.
 
 1.0.3	2026-10-30
-  - Ethics: EthicsApprovals and a README Ethics section quoting the article's ethics statement. Data files unchanged.
-  - Hand kinematics added from figshare 22009292 (CC BY 4.0): 37 release MAT files in the earlier source tree (MAT
-    header date day -> 01) and 37 sub-01/beh *_beh.tsv files with the release joint angles (degrees); README section;
-    code/cyberglove_beh.py. Not time-locked to the ECoG run (the glove has no TTL input).
+  - 37 CyberGlove tables with joint angles added (figshare 22009292); they are not time-locked to the ECoG. Ethics statement added.
 
 1.0.2	2026-10-21
-  - README: narrow-band spectral peaks at 90, 100, 120 or 200 Hz in the ECoG channel during ttl_window rows 8-36. Data files
-    unchanged.
+  - Note on narrow-band spectral peaks at 90, 100, 120 or 200 Hz in the ECoG channel during ttl_window rows 8-36. Data files unchanged.
 
 1.0.1	2026-10-16
-  - events.tsv: onsets and sample/end_sample moved 1 ms (1 sample) earlier; the release TTLwindow and firstTTLSpikeDrop values are
-    MATLAB 1-based indices.
-  - ieeg.json: ElectricalStimulation set to true with ElectricalStimulationParameters (direct cortical stimulation during some
-    trials per Taquet et al. 2023); Manufacturer Nihon Kohden, model EEG-1200AA (same article).
-  - README updated accordingly.
+  - events.tsv corrected: onsets and sample numbers moved 1 ms (1 sample) earlier, because the source counts from 1. ieeg.json: electrical stimulation and the device added.
 
 1.0.0	2026-10-14
   - BIDS conversion of figshare 22056560 for NEMAR.
